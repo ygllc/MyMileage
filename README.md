@@ -15,7 +15,7 @@ MyMileage is a modern Android app that makes tracking your vehicleâ€™s mileage ð
 
 
 <a href="https://play.google.com/store/apps/details?id=com.ygllc.mymileage">
-  <img src="https://github.com/user-attachments/assets/4dddbe98-ba72-4285-bb9d-87641528dfbc" width="200">
+  <img src="https://github.com/user-attachments/assets/cf0c8573-1a7c-4573-85db-cc3dddd151d9" width="200">
 </a>
 </div>
 
