@@ -5,13 +5,14 @@
 
 MyMileage is a modern Android app that makes tracking your vehicle’s mileage 🚙, fuel efficiency 📊, and trip history 📅 both simple and accurate. Designed with Jetpack Compose and Material 3 Expressive's UI, it delivers a clean, user-friendly experience for drivers of all kinds.
 
-[![Downloads](https://img.shields.io/github/downloads/yg-sudo/MyMileage/total)](https://github.com/yg-sudo/MyMileage/releases)
-[![Release](https://img.shields.io/github/v/release/yg-sudo/MyMileage)](https://github.com/yg-sudo/MyMileage/releases)
+[![Downloads](https://img.shields.io/github/downloads/ygllc/MyMileage/total)](https://github.com/ygllc/MyMileage/releases)
+[![Release](https://img.shields.io/github/v/release/ygllc/MyMileage?include_prereleases)](https://github.com/ygllc/MyMileage/releases)
 ![API](https://img.shields.io/badge/API-26-blue?logo=android)
-![License](https://img.shields.io/github/license/yg-sudo/MyMileage)
-![Build](https://img.shields.io/github/actions/workflow/status/yg-sudo/MyMileage/debug.yml?branch=master)
+![License](https://img.shields.io/github/license/ygllc/MyMileage)
+![Build](https://img.shields.io/github/actions/workflow/status/ygllc/MyMileage/debug.yml?branch=master)
 [![CodeRabbit](https://img.shields.io/badge/CodeRabbit-Reviews-orange)](https://coderabbit.ai)
-[![Gitpod](https://img.shields.io/badge/Gitpod-Open-blue?logo=gitpod)](https://gitpod.io/#https://github.com/ygllc/MyMileage)
+![Static Badge](https://img.shields.io/badge/AI-85%25-blue)
+
 
 <a href="https://play.google.com/store/apps/details?id=com.ygllc.mymileage">
   <img src="https://github.com/user-attachments/assets/4dddbe98-ba72-4285-bb9d-87641528dfbc" width="200">
